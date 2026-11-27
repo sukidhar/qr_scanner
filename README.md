@@ -1,5 +1,10 @@
 # QrScanner
 
+[![CI](https://github.com/sukidhar/qr_scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/sukidhar/qr_scanner/actions/workflows/ci.yml)
+[![Hex.pm](https://img.shields.io/hexpm/v/qr_scanner.svg)](https://hex.pm/packages/qr_scanner)
+[![Docs](https://img.shields.io/badge/hex-docs-blue.svg)](https://hexdocs.pm/qr_scanner)
+[![License](https://img.shields.io/hexpm/l/qr_scanner.svg)](LICENSE)
+
 Fast QR code decoding for Elixir, built for **full page images**: scanned
 worksheets, rendered PDF pages and phone photos where the code can be anywhere,
 at any angle, surrounded by handwriting.
