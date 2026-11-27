@@ -1,0 +1,11 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+qr_scanner-*.tar
+/tmp/
+/native/qr_scanner/target/
+/priv/native/

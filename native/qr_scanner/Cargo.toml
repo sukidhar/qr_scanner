@@ -1,0 +1,17 @@
+[package]
+name = "qr_scanner"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "qr_scanner"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustler = { version = "0.38", default-features = false, features = ["derive", "nif_version_2_15"] }
+rxing = { version = "0.9.4", default-features = false, features = ["decoders", "qrcode", "multi_barcode_readers", "encoding_rs"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
