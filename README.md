@@ -17,7 +17,7 @@ at any angle, surrounded by handwriting.
 ```elixir
 def deps do
   [
-    {:qr_scanner, github: "sukidhar/qr_scanner"}
+    {:qr_scanner, "~> 0.1.0"}
   ]
 end
 ```
